@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Runner"
+  short_description: "Run Python in local or sandboxed workspaces"
+  default_prompt: "Use $python-runner to select a project interpreter and run this Python task."
